@@ -1,0 +1,40 @@
+# Flutter
+build/
+.dart_tool/
+.packages
+.pub/
+pubspec.lock
+*.iml
+.idea/
+.metadata
+*.lock
+.flutter-plugins
+.flutter-plugins-dependencies
+Generated.xcconfig
+ephemeral/
+
+# Android
+android/.gradle/
+android/app/build/
+local.properties
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# APK output
+app-*.apk
+
+# Misc
+*.log
+*.tmp
